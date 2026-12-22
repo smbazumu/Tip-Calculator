@@ -1,0 +1,279 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: radial-gradient(rgba(233, 220, 44, 0.701), rgba(98, 219, 221, 0.859));
+    padding: 1.25rem;
+    max-width: 62.5rem;
+    margin: 0 auto;
+    font-family: "Fira Mono", monospace;
+    font-weight: 400;
+    font-style: normal;
+    min-height: 100vh;
+}
+
+body.dark {
+    background: radial-gradient(rgb(32, 32, 32), rgb(218, 215, 215));
+    color: whitesmoke;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.header p,
+.theme {
+    font-size: 0.875rem;
+}
+
+.theme img {
+    width: 0.875rem;
+    height: 0.875rem;
+    margin-left: 0.3125rem;
+}
+
+.toppart {
+    margin-bottom: 1.875rem;
+}
+
+.toppart h1 {
+    font-size: 3.125rem;
+    margin-bottom: 1.25rem;
+}
+
+.toppart span {
+    display: block;
+    color: gray;
+}
+
+.bottompart {
+    padding: 0.9375rem;
+    background: white;
+    border-radius: 0.9375rem;
+    max-width: 62.5rem;
+    width: 100%;
+}
+
+body.dark .bottompart {
+    background: radial-gradient(rgb(109, 108, 108), rgb(119, 101, 101));
+    color: whitesmoke;
+}
+
+.bottompart h2 {
+    margin-bottom: 1.875rem;
+}
+
+.bottompart p {
+    margin-bottom: 0.9375rem;
+}
+
+.bottomsection {
+    display: flex;
+    align-items: stretch;
+    width: 100%;
+    gap: 1.5rem;
+}
+
+.tipcalculations {
+    flex: 0.7;
+    width: 100%;
+}
+
+.tipcalculations p {
+    font-size: 1.0625rem;
+    margin-bottom: 0.625rem;
+}
+
+.tipcalculations h2 {
+    margin-bottom: 2.1875rem;
+}
+
+.inputwrapper {
+    display: flex;
+    width: 100%;
+    height: 3.4375rem;
+    align-items: center;
+    border: 0.0625rem solid gray;
+    border-radius: 0.9375rem;
+    overflow: hidden;
+    margin-bottom: 1.25rem;
+}
+
+.inputwrapper input {
+    flex: 1;
+    height: 100%;
+    border: none;
+    font-family: "Fira Mono", monospace;
+    font-weight: 400;
+    font-style: normal;
+}
+
+body.dark .inputwrapper {
+    background: white;
+}
+
+.inputwrapper input:focus {
+    outline: none;
+    border: none;
+}
+
+.inputwrapper b {
+    margin-left: 0.9375rem;
+    color: gray;
+}
+
+.inputwrapper button {
+    height: 3.4375rem;
+    width: 2.5rem;
+    background: rgb(243, 234, 234);
+}
+
+body.dark .inputwrapper button {
+    background: rgb(106, 228, 114);
+    color: black;
+}
+
+.tipselection {
+    margin-bottom: 1.875rem;
+    width: 100%;
+    border: none;
+}
+
+.tipselection input,
+.tipselection button {
+    width: 100%;
+    height: 2.8125rem;
+    text-align: center;
+    background: rgb(243, 234, 234);
+    border-radius: 0.625rem;
+    border: none;
+    font-family: "Fira Mono", monospace;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.tipselection button:hover,
+.tipselection button:focus,
+.inputwrapper button:hover,
+.inputwrapper button:focus,
+body.dark .inputwrapper button:hover,
+body.dark .inputwrapper button:focus,
+#reset:hover,
+#reset:focus {
+    cursor: pointer;
+    background: aquamarine;
+}
+
+.tipselection div {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.625rem;
+    width: 100%;
+    height: 100%;
+}
+
+.tipsummary {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    margin-bottom: 0.9375rem;
+    border-bottom: 0.0625rem solid rgb(212, 208, 208);
+    width: 100%;
+}
+
+.perclient {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 3.125rem;
+    border: none;
+}
+
+#pertip {
+    align-self: flex-start;
+    margin-left: auto;
+}
+
+#perperson {
+    align-self: flex-start;
+    margin-left: auto;
+}
+
+.finalsummary p {
+    margin-bottom: 2.5rem;
+    margin-top: 0.625rem;
+    background: gray;
+    padding: 0.5rem;
+    align-self: center;
+    border-radius: 0.625rem;
+}
+
+.finalsummary {
+    display: flex;
+    flex: 0.5;
+    flex-direction: column;
+    background: black;
+    color: white;
+    padding: 0.625rem;
+    border-radius: 0.625rem;
+    width: 100%;
+}
+
+#reset {
+    height: 3.125rem;
+    background: rgb(106, 228, 114);
+    border-radius: 0.625rem;
+    margin: 0 0.9375rem 0 0.9375rem;
+}
+
+.minus {
+    border-radius: 0.9375rem 0 0 0.9375rem;
+    border: none;
+}
+
+.plus {
+    border-radius: 0 0.9375rem 0.9375rem 0;
+    border: none;
+}
+
+#bill {
+    border: none;
+    margin-left: 0.9375rem;
+}
+
+#people {
+    text-align: center;
+}
+
+#theme:hover {
+    cursor: pointer;
+}
+
+@media (max-width: 48rem) {
+    .toppart h1 {
+        font-size: 2.25rem;
+    }
+
+    .bottomsection {
+        flex-direction: column;
+    }
+
+    .tipcalculations,
+    .finalsummary {
+        flex: none;
+        width: 100%;
+    }
+}
+
+@media (max-width: 30rem) {
+    body {
+        padding: 0.75rem;
+    }
+
+    .tipselection div {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
